@@ -6,5 +6,6 @@
 # Contacting me
 
 Do not contact me until you've read all the wiki.
+If its not a suggestion/something critical, you should make a Issue instead
 
 You can contact me on my discord: Bloxxy213#8826
