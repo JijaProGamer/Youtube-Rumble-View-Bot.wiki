@@ -51,20 +51,54 @@ videos:
 ```
 
 Well, this for sure looks long, boring and hard to understand!
+
 lets explain every argument from it!
 
 debug - true | false - Do not set it on 
+
 headless - true | false - If the browser will be invisible, may use less resouces
+
 browserPath - path to your browser, change every \ with \\, only chrome and chromium supported
 
 concurrency - How many browsers to run at the same time
+
 concurrencyInterval - every x seconds launch a new brower, x being concurrencyInterval
 
 proxyTimeout - after how many seconds to declare that the proxy is unusable, max 30
 
-videos - You can put as many videos as you want, but you already know this since you read the link I said to read, right?
+# videos - You can put as many videos as you want, but you already know this since you read the link I said to read, right?
 
 
 
-id: the id of the video (for example, for https://www.youtube.com/watch?v=dQw4w9WgXcQ?t=50 the id is "dQw4w9WgXcQ")
+id - the id of the video (for example, for https://www.youtube.com/watch?v=dQw4w9WgXcQ?t=50 the id is "dQw4w9WgXcQ")
 
+is_live - true | false - if the video is live, if not specified and it is live the bot will error
+
+watchTime - percent or seconds - how much to watch the video for before closing the page
+
+style - available styles to watch the video
+
+proxies - list of proxies to use to watch the video
+
+guest_views - how many views to make logged out, these are going to be used before logging into accounts
+
+
+## accounts - array of accounts, put as many as you want (optional)
+
+email - email of the account, if you use cookies its optional
+
+password - password of the account, if you use cookies its optional
+
+cookies - the cookies of the account. Get them using Cookie Editor plugin for google chrome and make it into a straight line by pasting the cookies into the google search bar and then copy-pasting it into the options file (optional)
+
+like - if it should like the video (optional)
+
+dislike - if it should dislike the video (optional)
+
+comment - If it should make a comment and what to comment (optional)
+
+likeAfter - at what moment of the video to like (optional, if not present then it likes right after load)
+
+dislikeAfter - at what moment of the video to dislike (optional, if not present then it dislikes right after load)
+
+commentAfter - at what moment of the video to comment (optional, if not present then it comments right after load)
