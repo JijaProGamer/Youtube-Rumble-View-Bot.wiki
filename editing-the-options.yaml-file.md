@@ -59,3 +59,12 @@ browserPath - path to your browser, change every \ with \\, only chrome and chro
 
 concurrency - How many browsers to run at the same time
 concurrencyInterval - every x seconds launch a new brower, x being concurrencyInterval
+
+proxyTimeout - after how many seconds to declare that the proxy is unusable, max 30
+
+videos - You can put as many videos as you want, but you already know this since you read the link I said to read, right?
+
+
+
+id: the id of the video (for example, for https://www.youtube.com/watch?v=dQw4w9WgXcQ?t=50 the id is "dQw4w9WgXcQ")
+
