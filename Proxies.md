@@ -15,7 +15,7 @@ examples:
  - socks5://niceserver:3128:me:myPassword
  - https://secureserver:443
 
-* What proxy types should you use
+# What proxy types should you use
 
 You should use ONLY resedential proxies. Datacenter/ISP views
 will get removed by youtube
@@ -27,3 +27,9 @@ the network packets
 If you want cheap resedential proxies, you could use my 
 proxy service for an very small price PLUS a 15% price 
 reduction for using my code
+
+# Rotating proxies
+
+My opinion is that rotating proxies (with a TTL of 10-15 minutes)
+are the easiest to set up, and once set up you will never
+have to change proxy settings again
