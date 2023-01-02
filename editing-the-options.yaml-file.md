@@ -1,7 +1,7 @@
 Before doing this, you should read [about how YAML works](https://www.redhat.com/en/topics/automation/what-is-yaml) and its syntax
 You should also use Visual Studio Code to edit YAML files, with the yaml extension
 
-So, what is the options.yaml (located in /cli/options.yaml) file? Well, it is made so you can customise the bot, and chose what videos to watch, how much to watch, etc.
+So, what is the options.yaml file? Well, it is made so you can customise the bot, and chose what videos to watch, how much to watch, etc.
 
 How does the file look like? Well, this in an example:
 
