@@ -58,7 +58,7 @@ debug - true | false - Do not set it on
 
 headless - true | false - If the browser will be invisible, may use less resouces
 
-browserPath - path to your browser, change every \ with \\, only chrome and chromium supported
+browserPath - path to your browser, change every \ with \\\ , only chrome and chromium supported
 
 concurrency - How many browsers to run at the same time
 
