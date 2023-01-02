@@ -6,6 +6,9 @@ So, what is the options.yaml file? Well, it is made so you can customise the bot
 How does the file look like? Well, this in an example:
 
 ```yaml
+close_server_on_finish: true
+server_port: 8955
+
 debug: false
 headless: false
 browserPath: "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
@@ -54,7 +57,11 @@ Well, this for sure looks long, boring and hard to understand!
 
 lets explain every argument from it!
 
-debug - true | false - Do not set it on 
+close_server_on_finish - true | false - if it should close the internal webserver on finish
+
+server_port - the port the server listens to, default 8955
+
+debug - true | false - Do not set it on unless you are modifying the bot
 
 headless - true | false - If the browser will be invisible, may use less resouces
 
