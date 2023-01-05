@@ -12,4 +12,5 @@ If its an suggestion, want help faster or want to get
 updated as fast as possible, you can join our discord server
 
 You can join our discord server: https://discord.gg/QRUafDAqHz
+
 You can contact me on my discord: Bloxxy213#8826
