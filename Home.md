@@ -3,6 +3,12 @@
  * [Proxies](https://github.com/JijaProGamer/youtubeWatchBot/wiki/Proxies)
  * [editing the options.yaml file](https://github.com/JijaProGamer/youtubeWatchBot/wiki/editing-the-options.yaml-file) (You should use the visual editor)
 
+# Supporting me
+
+I am working over 20 hours a week on this project, all for free so I will be thankfull for any donation
+
+if you consider to support me, my paypal is https://www.paypal.me/bloxxywashere
+
 # Contacting me
 
 Do not contact me until you've read all the wiki.
