@@ -1,7 +1,6 @@
 # Topics
  * [Getting started](https://github.com/JijaProGamer/youtubeWatchBot/wiki/Getting-started)
  * [Proxies](https://github.com/JijaProGamer/youtubeWatchBot/wiki/Proxies)
- * [editing the options.yaml file](https://github.com/JijaProGamer/youtubeWatchBot/wiki/editing-the-options.yaml-file) (You should use the visual editor)
 
 # Supporting me
 
