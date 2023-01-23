@@ -4,10 +4,15 @@ You can use authentification with the types:
  - user:password@ip:port
  - ip:port:user:password
 
+If you dont include protocol it will default to http
+
 an proxy should look like this: 
  - protocol://ip:port
  - protocol://user:password@ip:port
  - protocol://ip:port:user:password
+ - ip:port
+ - user:password@ip:port
+ - ip:port:user:password
 
 examples:
  - http://example.com:1080
