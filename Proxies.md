@@ -35,17 +35,7 @@ My opinion is that rotating proxies (with a TTL of 10-15 minutes)
 are the easiest to set up, and once set up you will never
 have to change proxy settings again
 
-# Proxies recommended by me
-
-* If you want cheap resedential proxies, you could use my 
-proxy service for an very small price PLUS a 15% price 
-reduction for using my code (Not released yet)
-
-I provide rotating socks4, socks5 and http proxies, for the 
-cheapest price for resedential proxies
-
-
-* Alternatively, You could use IPRoyal
+* IPRoyal
 
 IPRoyal has high-bandwith, low latency and relatively small price (Still higher price than mine,
 but its older so more proxies all over the world).
